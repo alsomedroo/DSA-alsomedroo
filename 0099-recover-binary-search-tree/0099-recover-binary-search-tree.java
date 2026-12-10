@@ -14,25 +14,37 @@
  * }
  */
 class Solution {
-    List<Integer> l;
-    int i;
+    TreeNode x;
+    TreeNode y;
+    TreeNode a;
+    TreeNode b;
     public void fn(TreeNode root){
         if(root==null)return;
         fn(root.left);
-        l.add(root.val);
+        if(x!=null && x.val>root.val){
+            if(a==null){
+                a = x;
+                y = root;
+            }
+            else b = root;
+        }
+        x = root;
         fn(root.right);
     }
-    public void fn2(TreeNode root){
-        if(root==null)return;
-        fn2(root.left);
-        root.val = l.get(i++);
-        fn2(root.right);
-    }
     public void recoverTree(TreeNode root) {
-        l = new ArrayList<>();
+        x = null;
+        y = null;
+        a = null;
+        b = null;
         fn(root);
-        Collections.sort(l);
-        i = 0;
-        fn2(root);
+        if(a!=null && b!=null){
+            int t = a.val;
+            a.val = b.val;
+            b.val = t;
+        }else if(y!=null && a!=null){
+            int t = a.val;
+            a.val = y.val;
+            y.val = t;
+        }
     }
 }
