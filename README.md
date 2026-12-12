@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Binary Indexed Tree
 |  |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1302-deepest-leaves-sum](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1302-deepest-leaves-sum) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [1609-even-odd-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1609-even-odd-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Complete Knapsack
 |  |
@@ -518,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1382-balance-a-binary-search-tree) |
 | [1609-even-odd-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1609-even-odd-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -590,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1382-balance-a-binary-search-tree) |
 | [1609-even-odd-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1609-even-odd-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
