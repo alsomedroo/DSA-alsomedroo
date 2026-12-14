@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1352-product-of-the-last-k-numbers) |
 | [2235-add-two-integers](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/2413-smallest-even-multiple) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Prefix Sum
 |  |
@@ -682,4 +683,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/0572-subtree-of-another-tree) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
