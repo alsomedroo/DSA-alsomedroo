@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3693-climbing-stairs-ii](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [1986-minimum-number-of-work-sessions-to-finish-the-tasks](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/1986-minimum-number-of-work-sessions-to-finish-the-tasks) |
 | [3693-climbing-stairs-ii](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/alsomedroo/DSA-alsomedroo/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
